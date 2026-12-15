@@ -32,5 +32,8 @@ Results from your own project go in git-ignored `references/knowledge-base/local
 ## Guards
 `kb.py validate` (also run by the pre-commit hook: `python3 scripts/kb.py install-hook`) fails when a committed claim is rewritten, evidence loses text, or project-private text (audit-trail ids (a letter, hyphen and three digits), local paths, plus names listed in your git-ignored `references/knowledge-base/local/private-patterns.txt`) appears in a publishable file.
 
+## Releasing a core
+Packaging a release and submitting it to the openFPGA Library inventory is covered by a separate skill: [openfpga-library-publishing](https://github.com/openfpga-library/openfpga-library-skill).
+
 ## Contributing
 Add entries with `python3 scripts/kb.py new ...`, then `kb.py validate` and `kb.py index`. Include exact source links, scope (firmware/core/date) and a hardware validation test.
